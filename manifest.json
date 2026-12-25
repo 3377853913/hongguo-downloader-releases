@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.24.9",
-  "build": 202612249,
+  "version": "2026.12.24.12",
+  "build": 2026122412,
   "url": "",
   "parts": [
     "parts/part-000.b64",
@@ -35,21 +35,9 @@
     "parts/part-029.b64",
     "parts/part-030.b64",
     "parts/part-031.b64",
-    "parts/part-032.b64",
-    "parts/part-033.b64",
-    "parts/part-034.b64",
-    "parts/part-035.b64",
-    "parts/part-036.b64",
-    "parts/part-037.b64",
-    "parts/part-038.b64",
-    "parts/part-039.b64",
-    "parts/part-040.b64",
-    "parts/part-041.b64",
-    "parts/part-042.b64",
-    "parts/part-043.b64",
-    "parts/part-044.b64"
+    "parts/part-032.b64"
   ],
-  "sha256": "c15f9679d7eede5e3b546da7cc1f6ba78c6162a38c009f760a721121269fcdc8",
-  "size": 103182478,
-  "notes": "自动更新托管接通：零配置自动更新，分卷下载拼装校验。"
+  "sha256": "03f1cf840e3cbc9361289edc93768eb7a84a7fa3c8f46c07f9cc17c2866053a4",
+  "size": 103220356,
+  "notes": "下载失败集自动多轮重试+签名横跳根治"
 }
